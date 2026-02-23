@@ -140,4 +140,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-Created as part of a data engineering practice project.
+Created as part of a data engineering personal practice project.
